@@ -19,7 +19,7 @@
   // CF Workers AI fallback when Novita FLUX.1 is unavailable
   "ai": {
     "binding": "AI"
-  }
+  },
 
   // ── Cloudflare D1 (SQLite) ─────────────────────────────────────────
   // Uncomment and add database_id after running:
